@@ -41,16 +41,16 @@ The input dataset is a .csv file with three columns (Date, Names, Medium), like 
 
 ## Notebook Structure
 
-- **[Introduction](#1-introduction)**
+- **[Introduction]**
   An overview of the project, data requirements, and setup instructions.
-- **[Aggregated Interactions](#2-aggregated-interactions)**
+- **[Aggregated Interactions]**
   Generates plots exploring overall total interaction trends, monthly frequencies, and communication mediums (Virtual vs. In-person)
-- **[Streaks](#3-streaks)**
+- **[Streaks]**
   Determines the longest consecutive days of interactions with specified individual. Generates highlight plot.
-- **[Individual Interactions](#4-individual-interactions)**
+- **[Individual Interactions]**
   Dives into a specific individual's metrics, including interaction percentiles and biweekly frequency visualizations.
-- **[Graphics Generate](#5-graphics-generate)**
+- **[Graphics Generate]**
   Visualization builder to compile your stats and charts into a single, cohesive, and shareable "Wrapped" infographic card.
-- **[Sandbox](#6-sandbox)**
+- **[Sandbox]**
   The wild, Wild West containing unfinished features, such as stacked monthly charts and local streak-bracket visualizers. And getting a silly arrow onto a graph.
 
