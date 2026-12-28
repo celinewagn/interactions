@@ -33,7 +33,7 @@ The input dataset is a .csv file with three columns (Date, Names, Medium), like 
 ## Usage
 1. Prepare or download an interaction dataset
 2. Place the CSV file in the designated directory
-3. Open the analysis notebook
+3. Open interactions.ipynb
 4. Configure the dataset filename, year, and selected individual
 5. Configure any custom fonts as desired
 6. Run the entire notebook to generate and export visualizations
